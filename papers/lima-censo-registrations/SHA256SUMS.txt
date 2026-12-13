@@ -1,0 +1,3 @@
+b2b83c27dee4789570046561e440391387959a68fcef56f1a6770c2cc2038cd6  README.md
+7b5f72c0b5b03e130bfd30448a7f0034c9fb5c88ebdafdeddf4a4bac020489f2  lima-censo-registrations-source.zip
+7d4ffdc67a1561104373755c92eb4541ab162c5bac3226ccbd3f48245b43a991  lima-censo-registrations.pdf

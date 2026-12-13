@@ -1,0 +1,3 @@
+ce187b24f5337e610c4fde5cd2104fd030ffc7d90eff330656ff3901156fa363  README.md
+85c01bf539103256da90008c4284f6315d6def3ef3b487323372fe8959ff7d19  huacrachuco-cathedral-levy-1601-source.zip
+f3606002bf0c0af2093c98bd013bbbfa3acdad87a4e7aa457073ebd109ea2b10  huacrachuco-cathedral-levy-1601.pdf

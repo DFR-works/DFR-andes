@@ -1,0 +1,3 @@
+28aef78d0dc3dea141e5c5254df728e3decb9d497922396e35bd1c656fa48cd4  README.md
+7544a8f66d22064a688d4a9f141404f03ec56919ba3b6af079d29c58a568b0b1  puruchuco-khipu-sum-check-source.zip
+10a79379757e7b25b0bbf4420a58677be431d9063568c91fa05fa52e9edafaa3  puruchuco-khipu-sum-check.pdf

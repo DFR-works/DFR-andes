@@ -1,0 +1,3 @@
+7df12e23082bd5f50a619c6a04af7055a7b59c5dda3289ce9362705300a71ee9  README.md
+27c5d67e55d25b6517e94771e668cfadb6e76ab2450dda9b48aa2fa0c6f39f53  aymaraes-mining-payrolls-1599-source.zip
+a3545552feb0b448bb8b95b5514c6989da6b53184bd7a334061dceabc3431c67  aymaraes-mining-payrolls-1599.pdf

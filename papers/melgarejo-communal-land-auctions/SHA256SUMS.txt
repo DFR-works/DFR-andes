@@ -1,0 +1,3 @@
+5b416a74a0ee13437171026430a746bdee97f01c098bdfc360e88c73f37d5e8e  README.md
+90d260f8c655b094849b607246eb549205df7d098c9ae1e5a9e4a041529dcccf  melgarejo-communal-land-auctions-source.zip
+cffdab256698e06e0ecdec1df983d2426f241ffbcb6d7d0563184fd984ef48fd  melgarejo-communal-land-auctions.pdf

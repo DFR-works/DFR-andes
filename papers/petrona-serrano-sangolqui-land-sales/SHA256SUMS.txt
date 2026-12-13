@@ -1,0 +1,3 @@
+7bf0c52ab6674c94b4a064aa4609e44d88fd02fb5702350285754d64ba5b6ab7  README.md
+bf79b8be338dde293c5a0b24c99b3fe87277317a1bcb044c2871e621b5342cbd  petrona-serrano-sangolqui-land-sales-source.zip
+906a78fe7175bacdfa9185e77e9380c5b037c37547057f7ac0072ffea8bfe955  petrona-serrano-sangolqui-land-sales.pdf

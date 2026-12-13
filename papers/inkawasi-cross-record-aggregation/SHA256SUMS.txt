@@ -1,0 +1,3 @@
+f7537c97ff2484341833c18902e844954d09666a1b1c057e07cfbf815271ee3d  README.md
+b60e1c076719d29ef08c9b9aab7e3d83b68c366d853fffc1e28e9f38319d89db  inkawasi-cross-record-aggregation-source.zip
+42cafee437abe210efd2baebc30825a26fd2307162853cc2c42dacdabf02b037  inkawasi-cross-record-aggregation.pdf
