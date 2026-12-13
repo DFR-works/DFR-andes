@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "DFR-andes"
+authors:
+  - name: "DFR"
+license: CC-BY-4.0
+repository-code: "https://github.com/DFR-works/dfr-andes"

@@ -80,3 +80,7 @@ Each paper includes an AI use disclosure stating that the work was conducted wit
 ## Citation
 
 Cite individual papers as: DFR. “Title.” DFR · Independent Research.
+
+## License
+
+Licensed under [CC BY 4.0](LICENSE).
