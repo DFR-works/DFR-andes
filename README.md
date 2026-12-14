@@ -2,6 +2,8 @@
 
 DFR · Independent Research
 
+Archived on Zenodo under concept DOI [10.5281/zenodo.25204833](https://doi.org/10.5281/zenodo.25204833) (latest release `2026-12-13`: [10.5281/zenodo.25204834](https://doi.org/10.5281/zenodo.25204834)).
+
 These thirteen studies examine how Andean societies recorded quantities, obligations, movements of people and transfers of property. They draw on surviving khipus, colonial testimony, mining payrolls, financial registers and historical inventories. Some identify relationships among records; others reconsider published interpretations through documentary comparison or reproducible calculation. Each study states its sources, verification instructions and the limits of its findings.
 
 ## Inca accounting and khipu interpretation
@@ -79,7 +81,7 @@ Each paper includes an AI use disclosure stating that the work was conducted wit
 
 ## Citation
 
-Cite individual papers as: DFR. “Title.” DFR · Independent Research.
+Cite individual papers as: DFR. “Title.” DFR · Independent Research. https://doi.org/10.5281/zenodo.25204833
 
 ## License
 

@@ -3,5 +3,6 @@ message: "If you use this work, please cite it as below."
 title: "DFR-andes"
 authors:
   - name: "DFR"
+doi: "10.5281/zenodo.25204833"
 license: CC-BY-4.0
 repository-code: "https://github.com/DFR-works/DFR-andes"
