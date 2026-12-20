@@ -4,7 +4,7 @@ DFR · Independent Research
 
 Archived on Zenodo under concept DOI [10.5281/zenodo.25204833](https://doi.org/10.5281/zenodo.25204833) (latest release `2026-12-13`: [10.5281/zenodo.25204834](https://doi.org/10.5281/zenodo.25204834)).
 
-These thirteen studies examine how Andean societies recorded quantities, obligations, movements of people and transfers of property. They draw on surviving khipus, colonial testimony, mining payrolls, financial registers and historical inventories. Some identify relationships among records; others reconsider published interpretations through documentary comparison or reproducible calculation. Each study states its sources, verification instructions and the limits of its findings.
+These twenty-six studies examine how Andean societies recorded quantities, obligations, movements of people and transfers of property. They draw on surviving khipus, colonial testimony, mining payrolls, financial registers and historical inventories. Some identify relationships among records; others reconsider published interpretations through documentary comparison or reproducible calculation. Each study states its sources, verification instructions and the limits of its findings.
 
 ## Inca accounting and khipu interpretation
 
@@ -24,6 +24,26 @@ These thirteen studies examine how Andean societies recorded quantities, obligat
   Sources: Koulouri thesis and two University of St Andrews data deposits.  
   Verification: [source and verification archive](papers/mangas-khipu-board-positions/mangas-khipu-board-positions-source.zip) · [package notes](papers/mangas-khipu-board-positions/README.md) · [checksums](papers/mangas-khipu-board-positions/SHA256SUMS.txt)
 
+- **[Trailing figure-eight knots in the Inkawasi khipus and exact limits of arithmetic identification](papers/inkawasi-trailing-figure-eight-knots/inkawasi-trailing-figure-eight-knots.pdf)**: Measures the placement and frequency of trailing figure-eight knots on 51 public Inkawasi khipus against 552 other public khipus with seven prespecified, Holm-corrected tests, and proves exact limits on identifying their arithmetic role without external constraints (Appendix A).  
+  Sources: Open Khipu Repository database (commit 4039ca51); Hyland; Khosla and Da Fieno Delucchi; Urton and Chu.  
+  Verification: [source and verification archive](papers/inkawasi-trailing-figure-eight-knots/inkawasi-trailing-figure-eight-knots-source.zip) · [package notes](papers/inkawasi-trailing-figure-eight-knots/README.md) · [checksums](papers/inkawasi-trailing-figure-eight-knots/SHA256SUMS.txt)
+
+- **[A documented monetary subunit on a modern Andean khipu and source-critical separation of the 1946 and 1948 Laramarca cattle specimens](papers/laramarca-khipu-monetary-subunit/laramarca-khipu-monetary-subunit.pdf)**: Verifies a documented 40-centavo (four-real) monetary subunit within the S/. 18.40 payment on a 1948 Laramarca cattle khipu, and separates the 1946 and 1948 cattle specimens that a later facsimile comparison pairs.  
+  Sources: Soto Flores (1946–1950); Salas García (2025); Radicati di Primeglio.  
+  Verification: [source and verification archive](papers/laramarca-khipu-monetary-subunit/laramarca-khipu-monetary-subunit-source.zip) · [package notes](papers/laramarca-khipu-monetary-subunit/README.md) · [checksums](papers/laramarca-khipu-monetary-subunit/SHA256SUMS.txt)
+
+- **[Accounting stages, Gregorian chronology, and a base-8 settlement residual in the Pomata-Potosi dossier (1618-1626)](papers/pomata-potosi-dossier/pomata-potosi-dossier.pdf)**: Separates the accounting stages of the Pomata–Potosí dossier ABNB Minas 730, checks its Gregorian dates, and audits the base-8 settlement residual of the 1623 ají sale.  
+  Sources: ABNB Minas 730; Murra; Medinaceli and Inch; Platt.  
+  Verification: [source and verification archive](papers/pomata-potosi-dossier/pomata-potosi-dossier-source.zip) · [package notes](papers/pomata-potosi-dossier/README.md) · [checksums](papers/pomata-potosi-dossier/SHA256SUMS.txt)
+
+- **[Museum accession numbers displaced by one row in the Open Khipu Repository database](papers/open-khipu-repository-accession-shift/open-khipu-repository-accession-shift.pdf)**: Shows that museum accession numbers in the Open Khipu Repository database are displaced by one row for a series of khipus relative to the repository's own master list of KH numbers.  
+  Sources: Open Khipu Repository khipu.db and master list okr-kh-numbers.csv; Brezine, Clindaniel, Ghezzi, Hyland and Medrano (2024).  
+  Verification: [source and verification archive](papers/open-khipu-repository-accession-shift/open-khipu-repository-accession-shift-source.zip) · [package notes](papers/open-khipu-repository-accession-shift/README.md) · [checksums](papers/open-khipu-repository-accession-shift/SHA256SUMS.txt)
+
+- **[Witness lineage, disputed cord readings and conditional cross-record limits in the Inkawasi khipus](papers/inkawasi-witness-lineage/inkawasi-witness-lineage.pdf)**: Traces the four public digital witnesses of Inkawasi khipu UR268 to a single 2015 transcription, tests the sensitivity of a conditional 98,718 cross-record sum to two cord anomalies, and bounds the scope of a 1,505 consolidation.  
+  Sources: Open Khipu Repository; Harvard Khipu Database workbook; Urton and Chu (2019); Khipu Field Guide workbook KH0505.  
+  Verification: [source and verification archive](papers/inkawasi-witness-lineage/inkawasi-witness-lineage-source.zip) · [package notes](papers/inkawasi-witness-lineage/README.md) · [checksums](papers/inkawasi-witness-lineage/SHA256SUMS.txt)
+
 ## Labor, taxation and population movements
 
 - **[Wages after death in two Aymaraes mining payrolls, 1599](papers/aymaraes-mining-payrolls-1599/aymaraes-mining-payrolls-1599.pdf)**: Classifies twenty death entries in two 1599 mita payrolls as transfers to named relatives or postings to accounts.  
@@ -41,6 +61,30 @@ These thirteen studies examine how Andean societies recorded quantities, obligat
 - **[Checking a Huacrachuco assessment against the 1601 cathedral levy](papers/huacrachuco-cathedral-levy-1601/huacrachuco-cathedral-levy-1601.pdf)**: Uses the paired 1601 cathedral charges to test competing tributary and rent figures for Huacrachuco.  
   Sources: Zavala; Hampe Martínez; Pereda López; Espinoza Claudio.  
   Verification: [source and verification archive](papers/huacrachuco-cathedral-levy-1601/huacrachuco-cathedral-levy-1601-source.zip) · [package notes](papers/huacrachuco-cathedral-levy-1601/README.md) · [checksums](papers/huacrachuco-cathedral-levy-1601/SHA256SUMS.txt)
+
+- **[Aggregate agreement and internal discrepancy in colonial Andean fiscal and labor registers](papers/colonial-andean-register-agreement/colonial-andean-register-agreement.pdf)**: Shows in three documented cases why agreement between printed register totals cannot authenticate component entries or prove independent enumeration.  
+  Sources: Hampe Martínez; López de Velasco; printed editions cited in the article.  
+  Verification: [source and verification archive](papers/colonial-andean-register-agreement/colonial-andean-register-agreement-source.zip) · [package notes](papers/colonial-andean-register-agreement/README.md) · [checksums](papers/colonial-andean-register-agreement/SHA256SUMS.txt)
+
+- **[Copied counts, tariff identities, variable tributary multipliers and silver-series discrepancies in Carangas and Arica, 1750-1877](papers/carangas-arica-tribute-counts/carangas-arica-tribute-counts.pdf)**: Tests with exact arithmetic how far fiscal class counts in Carangas and Arica tribute rolls measure liability rather than population, and checks discrepancies in Arica treasury silver series.  
+  Sources: Mardones Bravo; Valdebenito Soto; Gavira Márquez; Cook; published tables cited in the article.  
+  Verification: [source and verification archive](papers/carangas-arica-tribute-counts/carangas-arica-tribute-counts-source.zip) · [package notes](papers/carangas-arica-tribute-counts/README.md) · [checksums](papers/carangas-arica-tribute-counts/SHA256SUMS.txt)
+
+- **[Checking numeral variants in the 1568 Chayanta khipu testimony against the liquidation of accounts](papers/chayanta-khipu-numeral-variants/chayanta-khipu-numeral-variants.pdf)**: Recomputes the court's liquidation figures under competing modern transcriptions of the 1568 Chayanta khipu testimony to decide disputed numerals.  
+  Sources: AGI Justicia 651; Platt, Bouysse-Cassagne and Harris; Pärssinen and Kiviharju; Medrano.  
+  Verification: [source and verification archive](papers/chayanta-khipu-numeral-variants/chayanta-khipu-numeral-variants-source.zip) · [package notes](papers/chayanta-khipu-numeral-variants/README.md) · [checksums](papers/chayanta-khipu-numeral-variants/SHA256SUMS.txt)
+
+- **[First-year advances, conditional life rents and pension totals in the Vilcabamba instruments of 1565-1570](papers/vilcabamba-rents-1565/vilcabamba-rents-1565.pdf)**: Reconciles the recurring 5,000- and 3,500-peso figures across the Vilcabamba negotiation instruments of 1565–1570, distinguishing a first-year advance from a conditional life rent.  
+  Sources: Nowack (2004), AGI Justicia 657 no. 2; Guillén Guillén, AGI Lima 578 and 569.  
+  Verification: [source and verification archive](papers/vilcabamba-rents-1565/vilcabamba-rents-1565-source.zip) · [package notes](papers/vilcabamba-rents-1565/README.md) · [checksums](papers/vilcabamba-rents-1565/SHA256SUMS.txt)
+
+- **[Service recipients, labor allotments and December payroll counts in the 1599 Aymaraes mining books](papers/aymaraes-mita-allotments-1599/aymaraes-mita-allotments-1599.pdf)**: Companion note to the 1599 Aymaraes payroll study: compares named labor allotments with actual service recipients and examines the December payroll enumeration.  
+  Sources: Maldonado Pimentel and Estacio Tamayo (eds.), printed edition of BNP A-247 and A-242.  
+  Verification: [source and verification archive](papers/aymaraes-mita-allotments-1599/aymaraes-mita-allotments-1599-source.zip) · [package notes](papers/aymaraes-mita-allotments-1599/README.md) · [checksums](papers/aymaraes-mita-allotments-1599/SHA256SUMS.txt)
+
+- **[Fiscal classification, census frames and labor-accounting scope in sixteenth-century Chucuito](papers/chucuito-fiscal-classification/chucuito-fiscal-classification.pdf)**: Separates the 1572–1579 Toledo tasa and inspection records of Chucuito from later secondary syntheses so that demographic and tribute claims stay tied to the right census frame.  
+  Sources: Cook (1975) edition of the Toledo tasa; Pease (1970); Noejovich; Garci Díez de San Miguel.  
+  Verification: [source and verification archive](papers/chucuito-fiscal-classification/chucuito-fiscal-classification-source.zip) · [package notes](papers/chucuito-fiscal-classification/README.md) · [checksums](papers/chucuito-fiscal-classification/SHA256SUMS.txt)
 
 ## Indigenous property, credit and economic institutions
 
@@ -63,6 +107,14 @@ These thirteen studies examine how Andean societies recorded quantities, obligat
 - **[Old payments and new balances in a Peruvian rent register](papers/peruvian-rent-register/peruvian-rent-register.pdf)**: Uses five folios of an 1826–1828 rent register to show why its balances cannot be read directly as cash collected.  
   Sources: Archivo General de la Nación (Perú), PE AGN 06.2-G2-SF-DGC-2-156; Armas Asín.  
   Verification: [source and verification archive](papers/peruvian-rent-register/peruvian-rent-register-source.zip) · [package notes](papers/peruvian-rent-register/README.md) · [checksums](papers/peruvian-rent-register/SHA256SUMS.txt)
+
+- **[Indigenous communal land, payment instruments and restitution debt in Bolivia (1866-1907)](papers/bolivian-communal-land-restitution-debt/bolivian-communal-land-restitution-debt.pdf)**: Follows the 1871 order to reimburse purchasers of annulled Bolivian communal-land sales into the internal-debt accounts, including the series for restitution of lands of origin.  
+  Sources: Bolivian census of 1900, vol. II; Lora (1899); Bolivian laws of 1866–1871; Rodríguez Ostria.  
+  Verification: [source and verification archive](papers/bolivian-communal-land-restitution-debt/bolivian-communal-land-restitution-debt-source.zip) · [package notes](papers/bolivian-communal-land-restitution-debt/README.md) · [checksums](papers/bolivian-communal-land-restitution-debt/SHA256SUMS.txt)
+
+- **[Stewards' balances and table arithmetic in the accounts of the Benditas Animas confraternity, Omaguaca, 1666-1701](papers/omaguaca-confraternity-accounts/omaguaca-confraternity-accounts.pdf)**: Rechecks the five published tables of the Benditas Ánimas confraternity accounts and asks what the debtor table measures.  
+  Sources: González (2022); published tables cited in the article.  
+  Verification: [source and verification archive](papers/omaguaca-confraternity-accounts/omaguaca-confraternity-accounts-source.zip) · [package notes](papers/omaguaca-confraternity-accounts/README.md) · [checksums](papers/omaguaca-confraternity-accounts/SHA256SUMS.txt)
 
 ## Reproducing the results
 

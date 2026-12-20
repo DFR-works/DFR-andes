@@ -1,0 +1,3 @@
+ba51834f7234d3c1eee15056c4a93cf9eb586c22205243bb1cb644b4d7d1846d  README.md
+5f3100e5539b0f7b7a0ec44af06e9dc32f70568eb0be258a3a0e711d88fa2dbb  colonial-andean-register-agreement-source.zip
+3ef411d77b3570424a27e15a50572bc2be0d98447cdf5777565747ead3f7341b  colonial-andean-register-agreement.pdf

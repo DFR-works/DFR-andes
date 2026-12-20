@@ -1,0 +1,3 @@
+161ebc7d66f30462d0a042d58deecd9f05d3a2d126a65e637ae50f79112fdb09  README.md
+76ebc91c1d8d531563f5becd081152d22437b8d9967b6fcb4409494eca4a98aa  aymaraes-mita-allotments-1599-source.zip
+9f595897405a9fa7b678581ea296c1529f9fec4eddca87385adb7eb9723b8152  aymaraes-mita-allotments-1599.pdf

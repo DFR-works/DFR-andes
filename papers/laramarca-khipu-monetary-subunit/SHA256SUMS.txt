@@ -1,0 +1,3 @@
+984e315e8f7768ae69725a0349ae0fbd7ffeeb607beb8219f52cd8537910e435  README.md
+00f9c1289d368f96c4f3d75c7c307c990706aa9b6e946b0470f3a822bff72288  laramarca-khipu-monetary-subunit-source.zip
+7bc5810f10f0f769fe5a2c96e4e300799ebb3731f1a33dd8619bbf71981ed34c  laramarca-khipu-monetary-subunit.pdf

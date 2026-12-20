@@ -1,0 +1,3 @@
+0375bc384cd79d2e924645a8e2a132b8f0881e5a447e67bd6496de2936a86f6e  README.md
+2bfa4d99a21ec00e39bee47f4f458ced7f54b219863a2c36f5c3422b26dc07e6  bolivian-communal-land-restitution-debt-source.zip
+8c927724a69dc7109727896718f30964f844ad74a8744eab74a4e4c700302304  bolivian-communal-land-restitution-debt.pdf
